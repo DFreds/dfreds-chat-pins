@@ -42,7 +42,7 @@
 - Jump to the location of the pin in the main chat log by right-clicking it in the pinned chat log
 - When flushing the entire chat log, all pinned messages will remain
 
-![Chat Pins](https://www.dfreds-modules.com/assets/images/chat-pins-aa94092faa75ed44f329fe42f864d37a.png)
+![Chat Pins](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/chat-pins/img/chat-pins.png)
 
 ## Getting Started
 
