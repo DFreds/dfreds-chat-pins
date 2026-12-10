@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-    <b>DFreds Chat Pins</b> is a FoundryVTT module that allows pinning messages to the chat.
+    <b>DFreds Chat Pins</b> is a Foundry VTT module for pinning messages in the chat log.
 </p>
 
 ## Overview
@@ -44,10 +44,10 @@ messages stay when you flush the chat log.
 
 ## Features
 
-- Easily pin or unpin any message by right-clicking it
-- View an entirely separate chat log of all the pinned messages by pressing the button above the message box
-- Jump to the location of the pin in the main chat log by right-clicking it in the pinned chat log
-- When flushing the entire chat log, all pinned messages will remain
+- Pin or unpin any message by right-clicking it
+- View pinned messages in a separate Chat Pins Log opened from the button above the message box
+- Jump to a pinned message in the main chat log by right-clicking it in the Chat Pins Log
+- Keep pinned messages intact when flushing the chat log
 
 ![Pinning a chat message](https://raw.githubusercontent.com/DFreds/dfreds-module-docs/main/docs/free-modules/chat-pins/img/pin-message.gif)
 
