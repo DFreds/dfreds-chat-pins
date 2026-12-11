@@ -1,7 +1,7 @@
 {
     "id": "dfreds-chat-pins",
     "title": "DFreds Chat Pins",
-    "description": "A FoundryVTT module that allows pinning messages to the chat.",
+    "description": "A Foundry VTT module for pinning messages in the chat log.",
     "version": "1.0.0",
     "compatibility": {
         "minimum": 14,
