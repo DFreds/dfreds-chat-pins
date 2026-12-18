@@ -1,0 +1,23 @@
+{
+    "ChatPins": {
+        "AppName": "Registro de mensajes fijados",
+        "ChatPins": "Mensajes fijados",
+        "PinnedBy": "Fijado por {pinner}",
+        "Unknown": "Desconocido",
+        "JumpToPin": "Ir al mensaje fijado",
+        "PinMessage": "Fijar mensaje",
+        "UnpinMessage": "Desfijar mensaje",
+        "DeleteAllNote": "Los mensajes fijados no se eliminarán.",
+        "NoGmConnected": "Debe haber un GM conectado para fijar o desfijar mensajes que no sean tuyos.",
+        "Setting": {
+            "Player": "Jugador",
+            "TrustedPlayer": "Jugador de confianza",
+            "AssistantGM": "Asistente del GM",
+            "GameMaster": "Game Master",
+            "None": "Ninguno",
+
+            "PinPermissionName": "Permiso para fijar",
+            "PinPermissionHint": "Rol mínimo requerido para fijar o desfijar mensajes. Los usuarios con este rol pueden fijar o desfijar sus propios mensajes. Con socketlib instalado, también pueden fijar o desfijar mensajes de otros usuarios mientras haya un GM conectado."
+        }
+    }
+}
